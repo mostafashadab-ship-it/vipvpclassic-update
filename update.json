@@ -1,8 +1,8 @@
 {
-  "versionCode": 950,
-  "versionName": "950.0",
+  "versionCode": 985,
+  "versionName": "985.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "Automatic mode: (1) when Instagram opens through none of the tested IKEv2 servers (all \"no answer\"), the app no longer says Connected on the last IKEv2 server; it goes on with the other protocols (SSTP / L2TP / OpenVPN). (2) A server that logs in but carries no data (packets sent, less than 20% come back within 4 s) is dropped at once and the next server / protocol is used.",
-  "notesFa": "حالت خودکار: (۱) اگر اینستاگرام از هیچ‌کدام از سرورهای IKEv2 تست‌شده باز نشود (همه «no answer»)، دیگر روی آخرین سرور IKEv2 «Connected» نمی‌شود و به پروتکل‌های بعدی (SSTP / L2TP / OpenVPN) می‌رود. (۲) سروری که لاگین می‌شود ولی داده‌ای برنمی‌گرداند (بسته می‌فرستد و در ۴ ثانیه کمتر از ۲۰٪ برمی‌گردد) فوراً کنار گذاشته می‌شود و سرور / پروتکل بعدی امتحان می‌شود.",
+  "notes": "Accounts of other plans now see: \"Your subscription is not compatible with this app. To get a compatible subscription, visit vipvpclassic1.com or get one from your agent.\"",
+  "notesFa": "پیام اکانت ناسازگار تغییر کرد: «اشتراک شما با این برنامه سازگار نیست. برای تهیه‌ی اشتراک سازگار به vipvpclassic1.com سر بزنید یا از نماینده‌ی خود تهیه کنید.»",
   "sha256": ""
 }
