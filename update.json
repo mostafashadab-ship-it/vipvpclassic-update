@@ -1,8 +1,8 @@
 {
-  "versionCode": 1016,
-  "versionName": "1016.0",
+  "versionCode": 1030,
+  "versionName": "1030.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "Login screen now shows \"Supports Android 8 and above\". Nothing else changed.",
-  "notesFa": "صفحه ورود حالا «پشتیبانی از اندروید ۸ و بالاتر» را نشان می‌دهد. چیز دیگری تغییر نکرده.",
+  "notes": "If https gets no answer, one plain-http try now follows also for: device removal (same site API), the connectivity / tunnel checks (gstatic, 1.1.1.1) and the exit-country lookup. Not for updates, notices, DNS or the Instagram / speed tests (those stay https-only for safety or because http would measure the wrong thing).",
+  "notesFa": "اگر https جواب نداد، یک بار http هم امتحان می‌شود برای: حذف دستگاه (همان API سایت)، تست‌های اتصال/تونل (gstatic و 1.1.1.1) و تشخیص کشور خروجی. برای به‌روزرسانی، اعلان‌ها، DNS و تست اینستاگرام/سرعت فقط https می‌ماند (برای امنیت، یا چون http چیز دیگری را می‌سنجد).",
   "sha256": ""
 }
