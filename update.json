@@ -1,8 +1,8 @@
 {
-  "versionCode": 1030,
-  "versionName": "1030.0",
+  "versionCode": 1031,
+  "versionName": "1031.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "If https gets no answer, one plain-http try now follows also for: device removal (same site API), the connectivity / tunnel checks (gstatic, 1.1.1.1) and the exit-country lookup. Not for updates, notices, DNS or the Instagram / speed tests (those stay https-only for safety or because http would measure the wrong thing).",
-  "notesFa": "اگر https جواب نداد، یک بار http هم امتحان می‌شود برای: حذف دستگاه (همان API سایت)، تست‌های اتصال/تونل (gstatic و 1.1.1.1) و تشخیص کشور خروجی. برای به‌روزرسانی، اعلان‌ها، DNS و تست اینستاگرام/سرعت فقط https می‌ماند (برای امنیت، یا چون http چیز دیگری را می‌سنجد).",
+  "notes": "Less extra traffic while connected: the server health check is now passive (it uses the packets that come back through the tunnel; only after 10 s of unanswered packets one tiny TCP connect is made, no TLS / no http), the fail limit is 20 s. The exit-country lookup asks one page after another instead of 5-10 at once.",
+  "notesFa": "ترافیک اضافه‌ی بعد از اتصال کمتر شد: تست سلامت سرور حالا passive است (از بسته‌هایی که از تونل برمی‌گردند استفاده می‌کند؛ فقط بعد از ۱۰ ثانیه بسته‌ی بی‌جواب یک TCP connect کوچک، بدون TLS و بدون http)، و مهلت قطع ۲۰ ثانیه است. تشخیص کشور خروجی به‌جای ۵ تا ۱۰ درخواست همزمان، یکی‌یکی می‌پرسد.",
   "sha256": ""
 }
