@@ -1,8 +1,8 @@
 {
-  "versionCode": 1031,
-  "versionName": "1031.0",
+  "versionCode": 1032,
+  "versionName": "1032.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "Less extra traffic while connected: the server health check is now passive (it uses the packets that come back through the tunnel; only after 10 s of unanswered packets one tiny TCP connect is made, no TLS / no http), the fail limit is 20 s. The exit-country lookup asks one page after another instead of 5-10 at once.",
-  "notesFa": "ترافیک اضافه‌ی بعد از اتصال کمتر شد: تست سلامت سرور حالا passive است (از بسته‌هایی که از تونل برمی‌گردند استفاده می‌کند؛ فقط بعد از ۱۰ ثانیه بسته‌ی بی‌جواب یک TCP connect کوچک، بدون TLS و بدون http)، و مهلت قطع ۲۰ ثانیه است. تشخیص کشور خروجی به‌جای ۵ تا ۱۰ درخواست همزمان، یکی‌یکی می‌پرسد.",
+  "notes": "IKEv2: before trying the IKEv2 servers one by one, the app now pings them all at once (stops at the first answer). If no IKEv2 server answers the ping, IKEv2 is skipped and the next protocol starts at once. If even one server answers, the others are tried as before.",
+  "notesFa": "IKEv2: قبل از امتحان سرورهای IKEv2 یکی‌یکی، حالا همه با هم پینگ می‌شوند (با اولین جواب تمام می‌شود). اگر هیچ سرور IKEv2 پینگ نداشته باشد، IKEv2 رد می‌شود و مستقیم پروتکل بعدی شروع می‌شود. اگر حتی یک سرور پینگ داشته باشد، بقیه مثل قبل تست می‌شوند.",
   "sha256": ""
 }
