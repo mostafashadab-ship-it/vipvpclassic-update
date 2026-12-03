@@ -1,8 +1,8 @@
 {
-  "versionCode": 1058,
-  "versionName": "1058.0",
+  "versionCode": 1059,
+  "versionName": "1059.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "Whitelist: the count circle now sits right next to the word; the explanation in the apps dialog is in a soft rounded box for easier reading.",
-  "notesFa": "لیست سفید: دایره تعداد کنار کلمه قرار گرفت؛ توضیح داخل پنجره اپ‌ها در یک کادر کمرنگ گرد قرار گرفت تا راحت‌تر خوانده شود.",
+  "notes": "Update blocked by Samsung Auto Blocker: a short toast plus a clear dialog with the steps to turn Auto Blocker off (the long toast was being cut off).",
+  "notesFa": "وقتی مسدودکننده خودکار سامسونگ نصب بروزرسانی را متوقف کند: یک پیام کوتاه و یک پنجره واضح با مراحل خاموش کردن آن نمایش داده می‌شود (پیام طولانی قبلاً نصفه نمایش داده می‌شد).",
   "sha256": ""
 }
