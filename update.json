@@ -1,8 +1,8 @@
 {
-  "versionCode": 1032,
-  "versionName": "1032.0",
+  "versionCode": 1058,
+  "versionName": "1058.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "IKEv2: before trying the IKEv2 servers one by one, the app now pings them all at once (stops at the first answer). If no IKEv2 server answers the ping, IKEv2 is skipped and the next protocol starts at once. If even one server answers, the others are tried as before.",
-  "notesFa": "IKEv2: قبل از امتحان سرورهای IKEv2 یکی‌یکی، حالا همه با هم پینگ می‌شوند (با اولین جواب تمام می‌شود). اگر هیچ سرور IKEv2 پینگ نداشته باشد، IKEv2 رد می‌شود و مستقیم پروتکل بعدی شروع می‌شود. اگر حتی یک سرور پینگ داشته باشد، بقیه مثل قبل تست می‌شوند.",
+  "notes": "Whitelist: the count circle now sits right next to the word; the explanation in the apps dialog is in a soft rounded box for easier reading.",
+  "notesFa": "لیست سفید: دایره تعداد کنار کلمه قرار گرفت؛ توضیح داخل پنجره اپ‌ها در یک کادر کمرنگ گرد قرار گرفت تا راحت‌تر خوانده شود.",
   "sha256": ""
 }
