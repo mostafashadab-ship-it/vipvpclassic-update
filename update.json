@@ -1,8 +1,8 @@
 {
-  "versionCode": 1074,
-  "versionName": "1074.0",
-  "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "The kill switch info window now uses smaller text so it fits the screen. The red \"internet is blocked\" line on the main screen was removed. Server pings no longer vanish after a refresh while connected: busy servers that ask for a cookie are now counted as answering, and the last good ping is kept when one round fails during a connection.",
-  "notesFa": "متن پنجره‌ی توضیح کیل سویچ کوچک‌تر شد تا کامل دیده شود. خط قرمز «اینترنت مسدود است» از صفحه‌ی اصلی حذف شد. پینگ سرورها بعد از رفرش در حالت وصل دیگر از بین نمی‌رود: سرورهای پرمشغله که کوکی می‌خواهند حالا جواب‌دهنده حساب می‌شوند و اگر یک دور پینگ در زمان اتصال شکست بخورد، آخرین پینگ سالم نگه داشته می‌شود.",
+  "versionCode": 1105,
+  "versionName": "1105.0",
+  "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1-v1105.apk",
+  "notes": "New main-screen picture: a light version for day mode and a dark version for night mode.",
+  "notesFa": "عکس جدید صفحه‌ی اصلی: نسخه‌ی روشن برای حالت روز و نسخه‌ی تیره برای حالت شب.",
   "sha256": ""
 }
