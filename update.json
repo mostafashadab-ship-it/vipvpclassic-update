@@ -1,8 +1,8 @@
 {
-  "versionCode": 1166,
-  "versionName": "1166.0",
+  "versionCode": 1231,
+  "versionName": "1231.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "A server that got no ping answer 3 times in a row (e.g. the Netherlands one) is remembered as 'no answer' for 30 minutes instead of 3, also right after a network cut, so it is no longer tried first at every connect.",
-  "notesFa": "سروری که ۳ بار پشت‌سرهم پینگ جواب نداده (مثل هلند) به‌جای ۳ دقیقه، ۳۰ دقیقه «بدون پاسخ» به یاد سپرده می‌شود، حتی بعد از قطع شبکه، و دیگر در هر اتصال اول تست نمی‌شود.",
+  "notes": "\"-\" sign added to the Delete servers button.",
+  "notesFa": "علامت «−» کنار دکمه حذف سرور اضافه شد.",
   "sha256": ""
 }
