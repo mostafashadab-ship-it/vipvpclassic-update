@@ -1,8 +1,8 @@
 {
-  "versionCode": 1231,
-  "versionName": "1231.0",
+  "versionCode": 1354,
+  "versionName": "1354.0",
   "apkUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpclassic-update/main/vipvpclassic1.apk",
-  "notes": "\"-\" sign added to the Delete servers button.",
-  "notesFa": "علامت «−» کنار دکمه حذف سرور اضافه شد.",
+  "notes": "Game: the anchor is now visible at night.",
+  "notesFa": "بازی: لنگر حالا در شب دیده می‌شود.",
   "sha256": ""
 }
