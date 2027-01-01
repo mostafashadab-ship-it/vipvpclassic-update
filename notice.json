@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "udp-block-20270101",
+      "active": true,
+      "popup": true,
+      "notify": true,
+      "title": "Important notice",
+      "titleFa": "اطلاعیه‌ی مهم",
+      "text": "Hello to all our loyal VIP VPN friends,\n\nInternet disruption has become severe and all UDP protocols have been blocked.\n\nIf all servers stop working, watch for the update button inside the app. When we release an update, download and install the new version.\n\nThank you for your patience.",
+      "textFa": "سلام و درود به همه‌ی شما دوستداران باوفای VIP VPN 🌹\n\nعزیزان، اختلال اینترنت به‌شدت زیاد شده و تمام پروتکل‌های UDP بسته شده‌اند.\n\nاگر دیدید همه‌ی سرورها قطع شدند، حواستان به «بروزرسانی» داخل برنامه باشد. هر وقت آپدیت دادیم، برنامه را بروزرسانی کنید و نسخه‌ی جدید را دانلود و نصب کنید.\n\nاز صبر و همراهی شما سپاسگزاریم 🙏"
+    }
+  ]
 }
